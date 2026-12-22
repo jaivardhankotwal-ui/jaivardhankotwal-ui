@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:312e81,70:4c1d95,100:2563eb&height=220&section=header&text=Jai%20Vardhan%20Dev%20Kotwal&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Student%20%7C%20Software%20Developer&descSize=16&descAlignY=58" width="100%" alt="Jai Vardhan Dev Kotwal banner" />
+<img src="./assets/banner.svg" width="100%" alt="Jai Vardhan Dev Kotwal | AI &amp; ML Student | Software Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Hi%2C+I%27m+Jai+Vardhan+%F0%9F%91%8B;BTech+AI+%26+ML+Student;Building+AI+apps+and+software" alt="Introduction" />
 
